@@ -59,9 +59,7 @@ public class MyResource {
 		clientDAO.register(client);
 		EmailSending emailSending = new EmailSending();
 		emailSending.sendEmail(client);
-		//client.setDietician(new DieticianDAO().getDietician(1));
-		//Dietician dietician = new Dietician();
-		//client.setDietician(dietician);
+		//
 		
 		
 	}
